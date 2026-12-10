@@ -1,0 +1,6 @@
+{
+  "name": "Ethiopia Marketplace",
+  "description": "National bilingual Amharic & English Ethiopian multi-vendor marketplace, rentals, and advertising platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

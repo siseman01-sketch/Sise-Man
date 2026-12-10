@@ -1,0 +1,47 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --brand-primary: #1B56B5;
+  --brand-deep: #124392;
+  --brand-accent: #FFCA18;
+  --brand-coral: #EE5A24;
+  --brand-surface: #F4F5F7;
+  --brand-sand: #EEF1F6;
+  --brand-crimson: #E53E3E;
+}
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Ethiopic', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--brand-surface);
+    color: #1F2937;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .dark body {
+    background-color: #0F1420;
+    color: #F3F4F6;
+  }
+
+  .font-display {
+    font-family: 'Fraunces', 'Noto Serif Ethiopic', 'Noto Sans Ethiopic', Georgia, serif;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .no-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
